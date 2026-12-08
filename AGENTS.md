@@ -24,6 +24,10 @@ Use [`skills/animation-motions/reanimation-reference.md`](skills/animation-motio
 
 For user-interface motion, prefer transform/opacity and short, purposeful timelines where suitable. Respect `prefers-reduced-motion`, preserve keyboard and screen-reader behavior, avoid layout thrashing, and test entry, exit, rapid toggles, and interrupted animations. For character or explanatory animation, prioritize staging, readable silhouettes, anticipation, timing, and follow-through.
 
+## Subtitle design
+
+For subtitle and caption work, read [`skills/subtitle-design/SKILL.md`](skills/subtitle-design/SKILL.md) and inspect the closest format-specific example. Preserve transcript meaning, distinguish cue timing from word-level alignment, validate against the target language and frame, and provide a reduced-motion, readable fallback for animated captions. Treat automated transcription and translation as drafts that need review.
+
 ## User-provided files and references
 
 When redesigning or editing user-provided files, first inspect their format and intended use. Preserve the original unless the user explicitly asks for destructive replacement, keep changes scoped, and make the result easy to compare or revert. Do not infer permission to publish, upload, or reuse a user's file or asset elsewhere.
