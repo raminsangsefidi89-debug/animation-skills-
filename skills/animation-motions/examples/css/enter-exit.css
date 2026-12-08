@@ -1,0 +1,25 @@
+/*
+ * Small CSS state transition example.
+ * Pair these visual states with real hidden/inert/ARIA and focus management
+ * in the component; CSS alone does not provide accessible behavior.
+ */
+.motion-panel {
+  opacity: 0;
+  transform: translateY(-0.5rem) scale(0.98);
+  transform-origin: top center;
+  transition:
+    opacity 180ms ease-out,
+    transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.motion-panel[data-state="open"] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-panel {
+    transition: none;
+    transform: none;
+  }
+}
