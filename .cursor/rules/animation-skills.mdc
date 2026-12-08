@@ -3,4 +3,4 @@ description: Apply repository-wide guidance and the matching animation skill bef
 alwaysApply: true
 ---
 
-Read the root `AGENTS.md` before editing. For animation or motion tasks, read `skills/animation-motions/SKILL.md` and inspect its closest example. Use the repository as the primary reference for relevant patterns, but adapt them to the user's platform, existing code, accessibility needs, and performance constraints. Do not copy unrelated patterns mechanically.
+Read the root `AGENTS.md` before editing. For animation or motion tasks, read `skills/animation-motions/SKILL.md` and inspect its closest example. For AI illustration, image references, banners, frames, or storyboards, read `skills/ai-illustration/SKILL.md`, the closest example, `references/README.md`, and `docs/legal/image-rights-and-privacy.md`. Use relevant repository guidance, adapt it to the target, verify third-party rights, and ask before uploading user assets to external services. Do not copy unrelated patterns mechanically.

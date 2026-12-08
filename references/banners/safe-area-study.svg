@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
+  <title id="title">Original banner safe-area study</title>
+  <desc id="desc">A wide fictional banner layout with editable headline space on the left, a focal lantern illustration on the right, a dotted inner safe area, and a narrow crop guide. This is a schematic, not a finished commercial banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#10233a"/><stop offset=".6" stop-color="#274962"/><stop offset="1" stop-color="#6f533d"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#ffcf78" stop-opacity=".85"/><stop offset="1" stop-color="#ffcf78" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1440" height="480" fill="url(#bg)"/>
+  <path d="M0 372Q260 310 510 380T930 362T1440 355V480H0Z" fill="#14243a" opacity=".86"/>
+  <rect x="70" y="48" width="1300" height="384" rx="8" fill="none" stroke="#f2f3ee" stroke-width="2" stroke-dasharray="12 10" opacity=".7"/>
+  <text x="93" y="83" font-family="Arial,sans-serif" font-size="16" fill="#fff" opacity=".8">MASTER ART · KEEP ESSENTIAL CONTENT INSIDE THE DOTTED SAFE AREA</text>
+  <rect x="100" y="126" width="650" height="235" rx="8" fill="#0c1c2d" opacity=".43"/>
+  <text x="136" y="204" font-family="Arial,sans-serif" font-size="23" fill="#f6d398" letter-spacing="5">FIELD NOTES</text>
+  <text x="136" y="264" font-family="Arial,sans-serif" font-size="47" font-weight="700" fill="#fff8eb">A little light</text>
+  <text x="136" y="320" font-family="Arial,sans-serif" font-size="47" font-weight="700" fill="#fff8eb">goes a long way.</text>
+  <ellipse cx="1080" cy="287" rx="205" ry="180" fill="url(#light)"/>
+  <path d="M1015 190h130l-13 37h-104zM1036 227h88v116h-88zM1024 343h112l-12 20h-88z" fill="#bf7a3a" stroke="#ffdf9a" stroke-width="6"/>
+  <path d="M1040 190q40-57 80 0M1048 250h64M1048 270h64" fill="none" stroke="#ffe6b3" stroke-width="6"/>
+  <circle cx="1080" cy="286" r="28" fill="#ffe0a0" opacity=".9"/>
+  <rect x="1170" y="112" width="130" height="250" rx="5" fill="none" stroke="#89d4d0" stroke-width="3" stroke-dasharray="10 9"/>
+  <text x="1182" y="390" font-family="Arial,sans-serif" font-size="16" fill="#baf4ec">NARROW CROP CHECK</text>
+  <text x="100" y="455" font-family="Arial,sans-serif" font-size="15" fill="#d5e2e5">Fictional layout study · add final copy as editable type and preview each platform crop.</text>
+</svg>
