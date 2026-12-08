@@ -30,7 +30,7 @@ For subtitle and caption work, read [`skills/subtitle-design/SKILL.md`](skills/s
 
 ## User-provided files and references
 
-When redesigning or editing user-provided files, first inspect their format and intended use. Preserve the original unless the user explicitly asks for destructive replacement, keep changes scoped, and make the result easy to compare or revert. Do not infer permission to publish, upload, or reuse a user's file or asset elsewhere.
+For redesign or editing requests involving a user's file, read [`skills/file-redesign/SKILL.md`](skills/file-redesign/SKILL.md) and its brief template. First inspect format and intended use; preserve the original unless the user explicitly asks for destructive replacement, keep changes scoped, and make the result easy to compare or revert. Do not infer permission to publish, upload, or reuse a user's file or asset elsewhere.
 
 ## Research, references, and licensing
 
