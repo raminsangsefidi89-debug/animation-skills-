@@ -1,11 +1,11 @@
 # Animation Skills
 
-**A public, agent-friendly reference for learning animation through code.** This repository is intended for people and AI coding agents who need practical motion patterns, implementation guidance, and a carefully sourced path from animation ideas to working code.
+**A public, agent-friendly reference for animation, motion, and visual storytelling.** This repository is intended for people and AI agents who need practical motion patterns, implementation guidance, and a carefully sourced path from a visual idea to working animation or AI-assisted illustration.
 
 **Maintainer:** RaminSangsefidi<br>
 **Research snapshot:** 2026-12-08
 
-> **خلاصه:** این مخزن برای یادگیری و پیاده‌سازی انیمیشن با کد و کمک هوش مصنوعی ساخته شده است. بخش نخست دربارهٔ حرکت‌های انیمیشن است؛ دو بخش مستقل دیگر به بازطراحی فایل‌های کاربر و طراحی زیرنویس می‌پردازند.
+> **خلاصه:** این مخزن برای یادگیری و پیاده‌سازی انیمیشن با کد و کمک هوش مصنوعی ساخته شده است. بخش نخست دربارهٔ حرکت‌های انیمیشن است؛ سه بخش مستقل دیگر به بازطراحی فایل‌های کاربر، طراحی زیرنویس و تصویرسازی AI می‌پردازند.
 
 ## بخش‌های مخزن
 
@@ -16,6 +16,13 @@
 | [**حرکت‌های انیمیشن**](skills/animation-motions/SKILL.md) | بخش نخست و اولویت اصلی: انتخاب نوع حرکت، محرک، زمان‌بندی، easing، توالی، انتقال حالت، حرکت دوبعدی/سه‌بعدی و نمونه‌های کدنویسی قابل‌تطبیق. مرجع Reanimation در [این راهنما](skills/animation-motions/reanimation-reference.md) توضیح داده شده است. |
 | [**بازطراحی فایل‌های کاربر**](skills/file-redesign/SKILL.md) | بررسی فایل و هدف کاربر، حفظ محتوا و فایل اصلی، بازطراحی محدود و قابل‌برگشت و اعتبارسنجی نتیجه؛ همراه با [قالب brief](skills/file-redesign/templates/redesign-brief.md). |
 | [**طراحی زیرنویس**](skills/subtitle-design/SKILL.md) | راهنمای عملی زمان‌بندی، شکست سطر، خوانایی، تایپوگرافی، زیرنویس واژه‌به‌واژه، حرکت متن و خروجی‌های رایج ویدئویی. |
+| [**تصویرسازی AI و روایت بصری**](skills/ai-illustration/SKILL.md) | مسیر داستان‌محور از هدف عاطفی و shot list تا نور/ترکیب‌بندی، توجه بصری، نقد انسانی، استوری‌بورد، animatic و کاربرد مسئولانهٔ ابزارهای تصویرساز؛ همراه با [رفرنس‌ها](references/README.md) و [راهنمای حقوق تصویر و حریم خصوصی](docs/legal/image-rights-and-privacy.md). |
+
+### مسیر یادگیری تصویرسازی و روایت بصری
+
+داستان و هدف عاطفی ← shot list و دوربین/نور/ترکیب‌بندی ← بررسی محتاطانهٔ توجه بصری ← ارزیابی زیبایی‌شناختی و نقد انسانی ← استوری‌بورد، بازخورد و animatic ← هدایت سبک و تصویرسازی AI.
+
+پوشهٔ [رفرنس‌های بصری](references/README.md) راهنما و مطالعات شماتیک اصیل برای عکس، بنر، فریم ویدیو و استوری‌بورد دارد؛ عکس شخص ثالث یا still فیلم در آن بسته‌بندی نشده است. [راهنمای حقوق و حریم خصوصی](docs/legal/image-rights-and-privacy.md) آموزشی است و جایگزین مشاورهٔ حقوقی نیست. فهرست‌های پژوهشی ۳۰ مخزن انیمیشن و ۵۰ مخزن زیرنویس در ادامهٔ همین README حفظ شده‌اند.
 
 ## استفاده توسط دستیارهای هوش مصنوعی
 

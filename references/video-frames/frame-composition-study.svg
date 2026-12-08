@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Original video-frame composition study</title>
+  <desc id="desc">A single schematic 16:9 frame of a non-identifiable cyclist approaching a light on a bridge, with action direction, foreground, middle ground, and background labels. It is not a film still.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#16253c"/><stop offset="1" stop-color="#4e5d6a"/></linearGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#414c56"/><stop offset="1" stop-color="#151e2b"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#ffca70"/></marker>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="766" cy="185" r="37" fill="#ffc978"/>
+  <path d="M0 332 960 332V540H0Z" fill="url(#road)"/>
+  <path d="M0 334 389 370M960 334 571 370" stroke="#8d9ba4" stroke-width="8"/>
+  <path d="M0 359 400 386M960 359 560 386" stroke="#657783" stroke-width="4"/>
+  <path d="M377 434 480 350 583 434" fill="none" stroke="#d6e1e0" stroke-width="4" opacity=".76"/>
+  <circle cx="420" cy="425" r="27" fill="none" stroke="#182631" stroke-width="8"/>
+  <circle cx="530" cy="425" r="27" fill="none" stroke="#182631" stroke-width="8"/>
+  <path d="M420 425 455 386 480 425 420 425M455 386l44 1 31 38M455 386l-16-25M499 387l13-17" fill="none" stroke="#e6c68a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="447" cy="350" r="13" fill="#e6c68a"/>
+  <path d="M449 364 464 391 484 378" fill="none" stroke="#e6c68a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M460 328 640 292" stroke="#ffca70" stroke-width="4" marker-end="url(#arrow)"/>
+  <g fill="#fff" font-family="Arial,sans-serif">
+    <text x="30" y="48" font-size="25" font-weight="700">ONE FRAME · 16:9</text>
+    <text x="30" y="77" font-size="15" opacity=".82">Original schematic study · not a film still</text>
+    <text x="33" y="503" font-size="16">FOREGROUND: bridge rail</text>
+    <text x="373" y="503" font-size="16">MIDGROUND: readable action</text>
+    <text x="730" y="503" font-size="16">BACKGROUND: destination</text>
+  </g>
+  <rect x="320" y="180" width="320" height="180" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 8" opacity=".36"/>
+  <text x="601" y="277" fill="#ffe5b4" font-family="Arial,sans-serif" font-size="16">action / eyeline direction</text>
+</svg>
